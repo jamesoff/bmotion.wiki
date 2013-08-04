@@ -1,6 +1,6 @@
 # Hello
 
-If you are new to bMotion, you should read WhatIsbMotion
+If you are new to bMotion, you should read [[WhatIsbMotion|What Is bMotion]]
 
 You might also want to look at the Frequently Asked Questions.
 
