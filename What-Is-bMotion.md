@@ -24,4 +24,4 @@ There are certain other things you should know about bMotion, and I'll link to t
 
 ## Examples
 
-Perhaps some Examples of bMotion in action?
+Perhaps some [[Examples|Examples]] of bMotion in action?
