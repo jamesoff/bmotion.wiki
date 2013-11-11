@@ -1,9 +1,3 @@
-# Upgrading bMotion
-
-Please see Upgrading.
-
-# Installing bMotion
-
 Installing bMotion requires a working (but not in-depth) knowledge of eggdrop. Please don't bring bot-configuration problems to me. You can probably get help in #eggdrop on EFNet or something, or perhaps ​http://www.egghelp.org.
 
 ## You will need:
