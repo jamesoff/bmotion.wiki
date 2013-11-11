@@ -10,7 +10,7 @@ The Documentation is suitable for end-users and owners of bMotion bots. People w
 
 # Release information
 
-The current version of bMotion is 0.1.0, released Oct 28 2007. I don't release often heh. Important bits of documentation include Installing and Upgrading.
+The current version of bMotion is 0.1.0, released Oct 28 2007. I don't release often heh. Important bits of documentation include [Installing] and Upgrading (currently there is no Upgrading documentation).
 
 # Donate
 
