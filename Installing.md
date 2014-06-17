@@ -27,7 +27,7 @@ OR
  fetch the current version from github  
  `eggdrop/scripts% cd bmotion`
 * Copy the sample configuration file into the right place  
- `eggdrop/scripts/bmotion% cp modules/settings.sample.tcl local/settings.tcl`
+ `eggdrop/scripts/bmotion% mkdir local && cp modules/settings.sample.tcl local/settings.tcl`
 * Use your favourite editor (i.e. `vim`) to edit the config. The config file has lots of instructions about how to configure it. If you're in a hurry, look for things marked [important].  
  `eggdrop/scripts/bmotion% vim local/settings.tcl`
 * Tell your bot to load bMotion by putting `source scripts/bmotion/bMotion.tcl` (note the capital in the filename) at the end of your bot's config:  
@@ -44,6 +44,8 @@ OR
 Put the bmotion...tar.gz file in your eggdrop's scripts directory (usually .../scripts). Run `tar zxvf bmotion...tar.gz` (substituting the proper filename). This extracts the bMotion code to .../scripts/bmotion/.
 
 ### Configure the script
+
+Make the `local` directory in your bMotion install directory.
 
 Copy `modules/settings.sample.tcl` to `local/settings.tcl` and open it up in your favourite editor.
 
