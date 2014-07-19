@@ -1,1 +1,7 @@
 * [[Command Reference]]
+* [[Linking bMotion bots]]
+* [[Output Macros]]
+* [[Real Names]]
+* [[Output Plugins]]
+* [[Making the bot say stuff]]
+* [[Elections]]
