@@ -234,7 +234,7 @@ Syntax: `oops`
 
 Go on, be incompetent in front of the bot. I dare you.
 
-stupid bot
+## stupid bot
 
 Synopsis: Insult the bot
 
