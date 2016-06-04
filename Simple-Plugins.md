@@ -12,7 +12,7 @@ In your file, put a line like this:
 
 This line all all you need to define a working simple plugin!
 
-There's a plugin generator at http://www.bmotion.net/tools/generate_simple_plugin.php :warning: which you can use to make the line of code you need.
+There's a plugin generator at http://sakaki.jamesoff.net/bmotion_tools/generate_simple_plugin.php which you can use to make the line of code you need.
 
 The syntax is:
 
